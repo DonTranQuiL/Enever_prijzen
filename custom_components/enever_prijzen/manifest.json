@@ -2,9 +2,6 @@
   "domain": "enever_prijzen",
   "name": "Enever energie-prijzen",
   "after_dependencies": [],
-  "categories": [
-    "energy.energy_prices"
-  ],
   "codeowners": [
     "@Malosaaa"
   ],
