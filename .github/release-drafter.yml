@@ -26,4 +26,4 @@ template: |
   ## What's Changed
   $CHANGES
 
-  **Full Changelog**: https://github.com/DonTranQuiL/ADSB-For-Home-assistant/commits/$RESOLVED_VERSION
+  **Full Changelog**: https://github.com/$REPOSITORY/commits/$RESOLVED_VERSION
