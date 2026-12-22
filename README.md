@@ -23,6 +23,9 @@
   <a href="https://github.com/DonTranQuiL/Enever_prijzen/actions">
     <img src="https://img.shields.io/github/actions/workflow/status/DonTranQuiL/Enever_prijzen/hacs.yaml?style=for-the-badge&label=HACS%20VALIDATION&color=5dbb0f" alt="HACS Validation">
   </a>
+  <a href="https://github.com/DonTranQuiL/Enever_prijzen/actions/workflows/codeql.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/DonTranQuiL/Enever_prijzen/codeql.yml?style=for-the-badge&label=CodeQL" alt="CodeQL">
+  </a>
 
   <a href="https://github.com/pre-commit/pre-commit">
     <img src="https://img.shields.io/badge/pre--commit-enabled-5dbb0f?style=for-the-badge" alt="pre-commit">
@@ -234,8 +237,8 @@ So when the api limit has been reached it now stops calling the api till the nex
 U will get now an persistant notification in homeassistant that it will delete itself.
 <img width="512" height="221" alt="{5EA1AE55-8960-431F-90C5-6C9738CAFCB2}" src="https://github.com/user-attachments/assets/7cb31660-7c2c-428d-bc50-2580a37f25c5" />
 
+## 🔒 Beveiliging & Privacy
 
-
-
-
-
+- **Automatische beveiligingsscans:** Continu gescand bij elke commit, pull request en op een wekelijks schema met [GitHub CodeQL](https://github.com/DonTranQuiL/Enever_prijzen/actions/workflows/codeql.yml) en **Dependabot**-kwetsbaarheidsmeldingen.
+- **Geen telemetrie of tracking:** Deze integratie verzamelt geen gebruiksgegevens en stuurt niets door naar derden — er wordt alleen gecommuniceerd met de ingestelde databron en je lokale Home Assistant-instantie.
+- **Verantwoord melden:** Privé melden van kwetsbaarheden (Private Vulnerability Reporting) is ingeschakeld. Zie [SECURITY.md](https://github.com/DonTranQuiL/Enever_prijzen/security/policy) om een beveiligingsprobleem privé te melden.
